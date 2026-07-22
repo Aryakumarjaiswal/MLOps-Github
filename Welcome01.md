@@ -65,4 +65,9 @@ Previous HEAD position was fa20a69 2nd line added in welcome.py
 HEAD is now at 837806d First commit created
 
 C:\Users\ARYAN\OneDrive\Desktop\git-mlops><img width="1365" height="695" alt="image" src="https://github.com/user-attachments/assets/28e7c395-b031-4a94-aefe-b2092d48f40c" />
+```
 ## GIT COMMIT
+<img width="3072" height="4080" alt="gmail_images20260722_223833" src="https://github.com/user-attachments/assets/b84a3d1a-010e-4b81-b8aa-bf791b3604ee" />
+<img width="3072" height="4080" alt="gmail_images20260722_223818" src="https://github.com/user-attachments/assets/3c267e1c-faf9-4961-aca6-72ef18833ccb" />
+<img width="3072" height="4080" alt="gmail_images20260722_223724" src="https://github.com/user-attachments/assets/a749047a-6f84-4a58-a09e-b3df6453a436" />
+<img width="850" height="240" alt="image" src="https://github.com/user-attachments/assets/777542c5-bef9-4f28-8549-a35d6ed2f9ac" />
